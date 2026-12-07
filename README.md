@@ -169,7 +169,7 @@ Al finalizar la actividad comenzamos la **Unidad 2**, enfocada en ampliar las al
 
 Entre las ideas planteadas se encuentran:
 
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/402d164b-14e4-4669-86a0-5054fb1b7eeb" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/402d164b-14e4-4669-86a0-5054fb1b7eeb" />
 
 Estas ideas nos permitieron ampliar el enfoque del proyecto desde la medición de precipitaciones hacia la captura, transmisión, interpretación y comunicación de información para la gestión preventiva del riesgo.
 
@@ -312,8 +312,8 @@ Nos dividimos el trabajo por especialidad para dejar cerrados los diseños técn
 * **Electrónica:** Seleccionó la placa ESP32 DevKit, el sensor Hall digital (44E) para detectar las basculaciones mediante un imán permanente y el sensor ambiental DHT11. Además, se prepararon los archivos STL a escala 1:1 de las 6 piezas mecánicas del pluviómetro de balancín (base, embudo, balancín, tapa electrónica, tapón pasacables y cubierta Stevenson).
 * **Industrial:** Estructuró el protocolo básico de uso para los observadores comunitarios y delimitó los criterios de validación y exclusiones del prototipo.
 
-<img width="659" height="358" alt="image" src="https://github.com/user-attachments/assets/3ffed6e0-8b72-4d58-85df-a6487a2c101b" />
-<img width="1035" height="652" alt="image" src="https://github.com/user-attachments/assets/48ce5e60-54e6-4ba1-9f22-eaf777c23119" />
+<img width="459" height="258" alt="image" src="https://github.com/user-attachments/assets/3ffed6e0-8b72-4d58-85df-a6487a2c101b" />
+<img width="635" height="452" alt="image" src="https://github.com/user-attachments/assets/48ce5e60-54e6-4ba1-9f22-eaf777c23119" />
 
 ### Bitácora 27/10
 **Actividad: Entrega de Informe Intermedio y Presentación Oral (Pitch Unidad 2)**
@@ -330,7 +330,7 @@ Comenzamos la etapa de ejecución del prototipo (Unidad 3). Durante esta semana 
 * **Electrónica:** Realizó pruebas en protoboard con la ESP32, verificando la lectura por cambio de estado del sensor Hall en el pin GPIO 25 (alimentado a 5 V) y la lectura de temperatura/humedad del DHT11 en el pin GPIO 19 (3,3 V). Se descartó el módulo de reloj externo (RTC) para simplificar el montaje, obteniendo la marca temporal directamente desde el servidor al recibir los datos por Wi-Fi.
 * **Industrial e Informática:** Construyeron pluviómetros artesanales con botellas plásticas recicladas y escala graduada en centímetros para simular mediciones comunitarias desde distintas ubicaciones, mientras avanzaba la programación de la plataforma de consulta y la base de datos.
 
-<img width="1190" height="1280" alt="image" src="https://github.com/user-attachments/assets/c95be2e6-50b9-44fa-b1f0-44a94f912b8e" />
+<img width="590" height="680" alt="image" src="https://github.com/user-attachments/assets/c95be2e6-50b9-44fa-b1f0-44a94f912b8e" />
 
 ### Bitácora 24/11
 **Actividad: Ensamblaje mecánico, calibración volumétrica e integración con la plataforma**
@@ -342,7 +342,7 @@ Con las piezas impresas en 3D ya disponibles, procedimos al ensamblaje del mecan
 * Registramos el dispositivo bajo el identificador de estación simulada `SIM-02` (firmware `sjm-1.0.0`), configuramos la conexión Wi-Fi y validamos el envío exitoso de registros hacia la plataforma.
 * Comprobamos que tanto los reportes manuales ingresados desde los pluviómetros artesanales como las lecturas automáticas de la ESP32 quedaran almacenados en el historial diferenciando claramente su origen y estado (`DATO DE PRUEBA`).
 
-<img width="1042" height="428" alt="image" src="https://github.com/user-attachments/assets/2408c5a5-3379-4592-ade9-48f4930efbdf" />
+<img width="642" height="328" alt="image" src="https://github.com/user-attachments/assets/2408c5a5-3379-4592-ade9-48f4930efbdf" />
 
 ### Bitácora 01/12
 **Actividad: Presentación en Feria de Proyectos Capstone y cierre de prototipo**
