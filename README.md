@@ -330,7 +330,7 @@ Comenzamos la etapa de ejecución del prototipo (Unidad 3). Durante esta semana 
 * **Electrónica:** Realizó pruebas en protoboard con la ESP32, verificando la lectura por cambio de estado del sensor Hall en el pin GPIO 25 (alimentado a 5 V) y la lectura de temperatura/humedad del DHT11 en el pin GPIO 19 (3,3 V). Se descartó el módulo de reloj externo (RTC) para simplificar el montaje, obteniendo la marca temporal directamente desde el servidor al recibir los datos por Wi-Fi.
 * **Industrial e Informática:** Construyeron pluviómetros artesanales con botellas plásticas recicladas y escala graduada en centímetros para simular mediciones comunitarias desde distintas ubicaciones, mientras avanzaba la programación de la plataforma de consulta y la base de datos.
 
-<img width="590" height="680" alt="image" src="https://github.com/user-attachments/assets/c95be2e6-50b9-44fa-b1f0-44a94f912b8e" />
+<img width="390" height="480" alt="image" src="https://github.com/user-attachments/assets/c95be2e6-50b9-44fa-b1f0-44a94f912b8e" />
 
 ### Bitácora 24/11
 **Actividad: Ensamblaje mecánico, calibración volumétrica e integración con la plataforma**
