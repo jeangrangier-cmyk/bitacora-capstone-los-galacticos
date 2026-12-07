@@ -376,5 +376,5 @@ Durante la jornada recibimos la visita de representantes de **SERNAGEOMIN** y **
 
 <img width="441" height="454" alt="image" src="https://github.com/user-attachments/assets/1522fd23-65e2-46bc-b292-0550050a1928" />
 
-**Conclusión final de la bitácora**
+### Conclusión final de la bitácora
 El desarrollo articulado entre Electrónica, Informática e Industrial permitió validar satisfactoriamente la prueba de concepto en entorno controlado. Como proyección futura, quedan definidos los pasos para robustecer el encapsulado frente a condiciones climáticas adversas, incorporar autonomía energética mediante paneles solares/baterías y pilotear la herramienta directamente con juntas de vecinos de San José de Maipo.
