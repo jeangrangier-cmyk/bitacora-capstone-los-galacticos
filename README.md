@@ -332,17 +332,40 @@ Comenzamos la etapa de ejecución del prototipo (Unidad 3). Durante esta semana 
 
 <img width="390" height="480" alt="image" src="https://github.com/user-attachments/assets/c95be2e6-50b9-44fa-b1f0-44a94f912b8e" />
 
+### Bitácora 17/11
+**Actividad: Desarrollo y despliegue de la Plataforma Web de Monitoreo Comunitario**
+
+Avanzamos en la construcción de la interfaz web definitiva de la plataforma, desplegándola en entorno productivo mediante Cloudflare Workers (`https://monitoreo-cajon-del-maipo.monitoreocajon.workers.dev/`) para facilitar el acceso desde cualquier dispositivo móvil o computador sin necesidad de instalaciones locales.
+
+**Principales módulos implementados:**
+* **Panel Principal (Inicio):** Tarjetas de resumen en tiempo real con última precipitación registrada, temperatura ambiental, conteo de estaciones activas, observaciones publicadas y estado de último contacto de los dispositivos.
+* **Vistas de Consulta y Análisis:** Secciones dedicadas para *Precipitaciones*, *Temperatura*, *Observaciones*, *Historial* y *Mapa* territorial de San José de Maipo.
+* **Filtros y Trazabilidad:** Implementación de filtros dinámicos por período, estación, variable y origen del dato (diferenciando explícitamente entre registros reales/ciudadanos y datos simulados), junto con un módulo de gestión de *Dispositivos* y *Administración*.
+* **Enfoque Preventivo:** Incorporación del sello permanente *"Informar también es prevenir"* para reforzar el carácter informativo y comunitario de la herramienta.
+
+<img width="650" height="407" alt="image" src="https://github.com/user-attachments/assets/b0dfca44-afa7-4c99-806a-20f88009aaea" />
+
 ### Bitácora 24/11
-**Actividad: Ensamblaje mecánico, calibración volumétrica e integración con la plataforma**
+**Actividad: Ensamblaje mecánico, calibración volumétrica e integración con la plataforma web**
 
 Con las piezas impresas en 3D ya disponibles, procedimos al ensamblaje del mecanismo basculante (instalando el eje metálico de 2 mm y alojando el imán en el balancín) y al montaje de la placa ESP32 dentro del compartimento de la base.
 
-**Calibración y pruebas de integración**
+**Calibración y pruebas de integración en plataforma:**
 * Realizamos pruebas volumétricas aplicando cantidades controladas de agua con una jeringa de 5 ml, determinando el volumen de basculación del balancín (~10 ml por vuelco) y calculando la precipitación acumulada en milímetros considerando el área de captación del embudo ($109,29\text{ cm}^2$).
-* Registramos el dispositivo bajo el identificador de estación simulada `SIM-02` (firmware `sjm-1.0.0`), configuramos la conexión Wi-Fi y validamos el envío exitoso de registros hacia la plataforma.
-* Comprobamos que tanto los reportes manuales ingresados desde los pluviómetros artesanales como las lecturas automáticas de la ESP32 quedaran almacenados en el historial diferenciando claramente su origen y estado (`DATO DE PRUEBA`).
+* Registramos el dispositivo físico en la sección *Dispositivos* de la plataforma web bajo la estación `SIM-02` (firmware `sjm-1.0.0`), configurando la conectividad Wi-Fi y validando el envío automático de telemetría hacia el servidor.
+* Comprobamos en el panel principal y en la sección *Historial* la correcta recepción de registros (como mediciones de lluvia acumulada y temperatura ambiental), verificando que los filtros por estación y origen permitieran distinguir sin ambigüedad entre reportes manuales de observadores y lecturas del nodo experimental.
 
-<img width="642" height="328" alt="image" src="https://github.com/user-attachments/assets/2408c5a5-3379-4592-ade9-48f4930efbdf" />
+<img width="642" height="228" alt="image" src="https://github.com/user-attachments/assets/169fb0d5-c469-40eb-bdd5-4be5ba2712ac" />
+
+### Bitácora 28/11
+**Actividad: Pruebas de carga, registro de observaciones comunitarias y ajustes finales pre-feria**
+
+Realizamos una jornada de validación integral sobre la plataforma desplegada en `monitoreo-cajon-del-maipo.monitoreocajon.workers.dev/` simulando la operación simultánea de múltiples estaciones activas (4 estaciones en línea) y el ingreso de observaciones ciudadanas desde distintos puntos.
+
+**Resultados de la validación:**
+* Se publicaron 5 observaciones comunitarias de prueba verificando su visualización inmediata en el dashboard y en el historial.
+* Se comprobó el indicador de estado de conexión en tiempo real (*En línea*) y el registro exacto de marca temporal (hora de Chile) en el servidor tras cada contacto del hardware.
+* Con el sistema validado y estable, preparamos el material gráfico (póster) y el guion de demostración en vivo para la Feria de Proyectos Capstone.
 
 ### Bitácora 01/12
 **Actividad: Presentación en Feria de Proyectos Capstone y cierre de prototipo**
