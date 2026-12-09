@@ -344,6 +344,7 @@ Avanzamos en la construcción de la interfaz web definitiva de la plataforma, de
 * **Enfoque Preventivo:** Incorporación del sello permanente *"Informar también es prevenir"* para reforzar el carácter informativo y comunitario de la herramienta.
 
 <img width="650" height="307" alt="image" src="https://github.com/user-attachments/assets/b0dfca44-afa7-4c99-806a-20f88009aaea" />
+[https://monitoreo-cajon-del-maipo.monitoreocajon.workers.dev/]
 
 ### Bitácora 24/11
 **Actividad: Ensamblaje mecánico, calibración volumétrica e integración con la plataforma web**
